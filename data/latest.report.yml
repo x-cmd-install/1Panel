@@ -2,103 +2,103 @@ about:
   description: "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。"
   license: GPL-3.0
   homepage: https://1panel.cn
-  head: b8ee0a6
+  head: b6b40ab
   archived: false
   latestVersion: "v2.5.1"
   latestRelease: "v2.5.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:17:01Z
+  collectedAt: 2026-12-02T21:40:33Z
 timeline:
   created: 2022-07-19
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-12
   lastRelease: 2026-11-12
   lastPrerelease: 
 popularity:
-  star: 37570
+  star: 37575
   watcher: 193
-  fork: 3424
+  fork: 3426
   release: 133
   contributor: 132
-  pullRequest: 6267
-  issue: 7338
+  pullRequest: 6274
+  issue: 7343
 language:
-  Go: 15997980
-  Vue: 5751683
+  Go: 16035926
+  Vue: 5754227
   JavaScript: 28309
   Shell: 17726
   Makefile: 1577
   PHP: 511
-totalBytes: 21797786
+totalBytes: 21838276
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
-    mergedPR: 190
+    mergedPR: 187
     openPR: 1
-    closedIssue: 60
-    openIssue: 61
-    commit: 164
+    closedIssue: 58
+    openIssue: 63
+    commit: 171
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 5
-    mergedPR: 303
+    mergedPR: 310
     openPR: 12
     closedIssue: 153
-    openIssue: 109
-    commit: 308
+    openIssue: 112
+    commit: 315
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 8
     mergedPR: 404
     openPR: 12
-    closedIssue: 272
-    openIssue: 134
-    commit: 400
+    closedIssue: 270
+    openIssue: 137
+    commit: 407
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 13
-    mergedPR: 689
+    mergedPR: 687
     openPR: 12
-    closedIssue: 520
-    openIssue: 183
-    commit: 677
+    closedIssue: 521
+    openIssue: 185
+    commit: 684
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 31
-    mergedPR: 1461
+    mergedPR: 1466
     openPR: 12
-    closedIssue: 1234
-    openIssue: 234
-    commit: 1455
+    closedIssue: 1233
+    openIssue: 237
+    commit: 1462
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 58
-    mergedPR: 3149
+    mergedPR: 3143
     openPR: 12
     closedIssue: 2943
-    openIssue: 286
-    commit: 2869
+    openIssue: 289
+    commit: 2877
 total:
   release: 133
-  mergedPR: 5809
+  mergedPR: 5816
   openPR: 12
-  closedIssue: 7046
-  openIssue: 292
-  commit: 5911
+  closedIssue: 7048
+  openIssue: 295
+  commit: 5919
 ---
 path: /home/runner/.x-repo/github.com/1Panel-dev/1Panel
-collectedAt: 2026-12-01T16:17:29Z
+collectedAt: 2026-12-02T21:41:07Z
 loc:
   Go:
-    code: 256675
-    comments: 8673
-    blanks: 16802
-    files: 1046
+    code: 257515
+    comments: 8709
+    blanks: 16839
+    files: 1049
   TypeScript:
-    code: 127425
+    code: 127505
     comments: 117
-    blanks: 2516
+    blanks: 2517
     files: 233
   Json:
     code: 80132
@@ -106,14 +106,14 @@ loc:
     blanks: 6
     files: 11
   Vue:
-    code: 22926
+    code: 22927
     comments: 5
-    blanks: 1170
+    blanks: 1171
     files: 636
   Yaml:
-    code: 17684
+    code: 17732
     comments: 906
-    blanks: 1056
+    blanks: 1068
     files: 29
   Sass:
     code: 1886
@@ -166,10 +166,10 @@ loc:
     blanks: 489
     files: 21
 total:
-  code: 635817
-  comments: 11312
-  blanks: 31417
-  files: 2086
+  code: 636859
+  comments: 11348
+  blanks: 31468
+  files: 2089
 ---
 
 ---
