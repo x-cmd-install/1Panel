@@ -37,22 +37,22 @@ Total: **513,454** lines of code across **1961** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 37,629 · **Forks**: 3,438 · **Open issues**: 7,383 · **Contributors**: 133
+- **Stars**: 37,641 · **Forks**: 3,438 · **Open issues**: 7,386 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 5863 · **Open PRs**: 15 · **Closed issues**: 7141 · **Open issues**: 242 · **Commits**: 5966
+- **Releases**: 135 · **Merged PRs**: 5863 · **Open PRs**: 15 · **Closed issues**: 7141 · **Open issues**: 245 · **Commits**: 5966
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 153 | 4 | 84 | 36 | 145 |
-| last60d | 2026-10-12 | 7 | 323 | 15 | 195 | 79 | 321 |
-| 90d | 2026-09-12 | 10 | 413 | 15 | 315 | 101 | 418 |
-| last180d | 2026-06-14 | 14 | 697 | 15 | 573 | 145 | 695 |
-| 360d | 2025-12-16 | 32 | 1464 | 15 | 1250 | 190 | 1467 |
-| last720d | 2024-12-21 | 59 | 3092 | 15 | 3004 | 234 | 2913 |
+| 30d | 2026-11-12 | 3 | 142 | 4 | 83 | 37 | 145 |
+| last60d | 2026-10-13 | 7 | 316 | 15 | 186 | 82 | 321 |
+| 90d | 2026-09-13 | 10 | 413 | 15 | 312 | 104 | 418 |
+| last180d | 2026-06-15 | 14 | 690 | 15 | 568 | 148 | 695 |
+| 360d | 2025-12-17 | 32 | 1449 | 15 | 1244 | 193 | 1467 |
+| last720d | 2024-12-22 | 59 | 3092 | 15 | 2999 | 237 | 2913 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for 1Panel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:04:07Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:06:36Z._
