@@ -14,15 +14,15 @@ x install 1Panel
 
 ## Code insight
 
-Total: **514,964** lines of code across **1967** files in the top 5 languages.
+Total: **517,103** lines of code across **1982** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 257,568 | 8,783 | 16,896 | 1049 |
-| TypeScript | 129,965 | 120 | 2,560 | 238 |
+| Go | 258,735 | 8,805 | 16,972 | 1060 |
+| TypeScript | 130,493 | 123 | 2,568 | 240 |
 | Json | 80,145 | 0 | 6 | 11 |
-| Vue | 23,319 | 5 | 1,182 | 640 |
-| Yaml | 19,424 | 906 | 1,068 | 29 |
+| Vue | 23,586 | 5 | 1,184 | 642 |
+| Yaml | 19,544 | 906 | 1,080 | 29 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **514,964** lines of code across **1967** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.6.1` (2026-12-15)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 37,671 · **Forks**: 3,445 · **Open issues**: 7,421 · **Contributors**: 136
+- **Stars**: 37,667 · **Forks**: 3,445 · **Open issues**: 7,424 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 136 · **Merged PRs**: 5881 · **Open PRs**: 18 · **Closed issues**: 7164 · **Open issues**: 257 · **Commits**: 5984
+- **Releases**: 136 · **Merged PRs**: 5892 · **Open PRs**: 14 · **Closed issues**: 7181 · **Open issues**: 243 · **Commits**: 5995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 132 | 7 | 81 | 54 | 129 |
-| last60d | 2026-10-19 | 8 | 323 | 7 | 185 | 88 | 327 |
-| 90d | 2026-09-19 | 9 | 407 | 18 | 298 | 110 | 410 |
-| last180d | 2026-06-21 | 14 | 699 | 18 | 575 | 160 | 703 |
-| 360d | 2025-12-23 | 33 | 1436 | 18 | 1241 | 207 | 1454 |
-| last720d | 2024-12-28 | 60 | 3081 | 18 | 3001 | 249 | 2912 |
+| 30d | 2026-11-19 | 3 | 135 | 3 | 87 | 45 | 140 |
+| last60d | 2026-10-20 | 8 | 326 | 3 | 201 | 72 | 338 |
+| 90d | 2026-09-20 | 9 | 414 | 14 | 306 | 96 | 421 |
+| last180d | 2026-06-22 | 14 | 708 | 14 | 590 | 146 | 714 |
+| 360d | 2025-12-24 | 33 | 1446 | 14 | 1253 | 193 | 1465 |
+| last720d | 2024-12-29 | 60 | 3092 | 14 | 3018 | 235 | 2921 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for 1Panel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:10:56Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:03:49Z._
