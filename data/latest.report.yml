@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.6.2"
   latestRelease: "v2.6.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:41:24Z
+  collectedAt: 2027-01-02T06:01:49Z
 timeline:
   created: 2022-07-19
   lastCommit: 2027-01-01
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 37727
+  star: 37726
   watcher: 193
-  fork: 3443
+  fork: 3444
   release: 137
   contributor: 139
-  pullRequest: 6454
-  issue: 7500
+  pullRequest: 6455
+  issue: 7504
 language:
   Go: 16705695
   Vue: 5976321
@@ -32,63 +32,63 @@ language:
 totalBytes: 22738553
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 4
-    mergedPR: 165
-    openPR: 10
-    closedIssue: 86
-    openIssue: 70
+    mergedPR: 164
+    openPR: 11
+    closedIssue: 84
+    openIssue: 74
     commit: 170
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
-    mergedPR: 353
-    openPR: 10
-    closedIssue: 187
-    openIssue: 90
+    mergedPR: 347
+    openPR: 11
+    closedIssue: 184
+    openIssue: 94
     commit: 356
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 9
-    mergedPR: 476
-    openPR: 21
-    closedIssue: 303
-    openIssue: 118
+    mergedPR: 475
+    openPR: 22
+    closedIssue: 300
+    openIssue: 120
     commit: 487
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 15
-    mergedPR: 750
-    openPR: 21
+    mergedPR: 749
+    openPR: 22
     closedIssue: 603
-    openIssue: 164
+    openIssue: 167
     commit: 759
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 32
-    mergedPR: 1484
-    openPR: 21
-    closedIssue: 1237
-    openIssue: 212
+    mergedPR: 1479
+    openPR: 22
+    closedIssue: 1233
+    openIssue: 216
     commit: 1506
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 60
     mergedPR: 3130
-    openPR: 21
+    openPR: 22
     closedIssue: 3037
-    openIssue: 249
+    openIssue: 253
     commit: 3014
 total:
   release: 137
   mergedPR: 5982
-  openPR: 21
+  openPR: 22
   closedIssue: 7244
-  openIssue: 256
+  openIssue: 260
   commit: 6099
 ---
 path: /home/runner/.x-repo/github.com/1Panel-dev/1Panel
-collectedAt: 2027-01-01T06:41:50Z
+collectedAt: 2027-01-02T06:02:22Z
 loc:
   Go:
     code: 265922
